@@ -6,7 +6,7 @@
 
 Operational backbone for growing companies, from idea to execution.
 
-[allteckinfra.com](https://www.allteckinfra.com) · [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · Brazil · USA · Global
+[Allteck Infra website](https://elisondiniz.github.io/allteck-infra/) · [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · Brazil · USA · Global
 
 </div>
 
