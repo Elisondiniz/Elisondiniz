@@ -4,7 +4,7 @@
 ### Co-founder & CEO · Allteck Group
 IT infrastructure · Process automation · AI integration · Business operations
 
-🌐 [allteck-infra.github.io](https://allteck-infra.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · Brazil · USA · Global
+🌐 [allteck-infra.github.io](https://allteck-infra.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · Brasil
 
 </div>
 
