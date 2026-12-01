@@ -6,7 +6,7 @@
 
 Operational backbone for growing companies, from idea to execution.
 
-[Allteck Infra website](https://elisondiniz.github.io/allteck-infra/) · [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · Brazil · USA · Global
+[Allteck Infra website](https://allteck-infra.github.io) · [LinkedIn](https://www.linkedin.com/in/elisondiniz/) · Brazil · USA · Global
 
 </div>
 
@@ -18,7 +18,7 @@ I build the operational structure that lets companies grow without losing contro
 
 Over 25 years across operations, IT and finance. For seven years I ran operations at Rio de Janeiro's Galeão International Airport, leading a team of 33, implementing automated gate control and supporting airport operations for the Rio 2016 Olympic Games.
 
-### Allteck Infra
+### [Allteck Infra](https://github.com/allteck-infra)
 
 Co-founded with my twin brother, [Allison Diniz](https://www.linkedin.com/in/allison-diniz-865a30174/).
 
